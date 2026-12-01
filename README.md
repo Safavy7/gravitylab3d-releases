@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases"><img src="https://img.shields.io/badge/Download-coming%20soon-ff4d8d?style=for-the-badge" alt="Download: coming soon"></a>
+  <a href="https://github.com/Safavy7/gravitylab3d-releases/releases/latest"><img src="https://img.shields.io/badge/Download-for%20Windows-ff4d8d?style=for-the-badge" alt="Download for Windows"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-23293a?style=for-the-badge" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/Price-free%20for%20now-23293a?style=for-the-badge" alt="Free for now">
 </p>
@@ -77,8 +77,15 @@ Your videos are yours. Post them, sell them and monetise them, with no credit ne
 <h2 align="center">Download</h2>
 
 <p align="center">
-  The first version is on its way. It will appear under <a href="../../releases"><b>Releases</b></a>.<br>
-  Press <b>Watch → Custom → Releases</b> at the top of this page to be told when it is out.
+  <a href="https://github.com/Safavy7/gravitylab3d-releases/releases/latest"><b>Get the latest version</b></a>, run the setup file, and follow the steps.<br>
+  It updates itself from then on.
+</p>
+
+<p align="center">
+  <sub>
+    The app is not code-signed yet, so Windows may say "Windows protected your PC".<br>
+    If you downloaded it from this page, choose <b>More info</b>, then <b>Run anyway</b>.
+  </sub>
 </p>
 
 <p align="center">
